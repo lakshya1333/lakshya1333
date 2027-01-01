@@ -1,4 +1,4 @@
-<img width="498" height="200" alt="image" src="https://github.com/user-attachments/assets/1bb1d35c-f0cc-4e62-85f0-79767e3c2cbb" />
+<img width="450" height="200" alt="image" src="https://github.com/user-attachments/assets/1bb1d35c-f0cc-4e62-85f0-79767e3c2cbb" />
 
 
 # hey, I'm Lakshya 👋
