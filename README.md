@@ -1,24 +1,18 @@
-<img width="498" height="280" alt="image" src="https://github.com/user-attachments/assets/1bb1d35c-f0cc-4e62-85f0-79767e3c2cbb" />
+<img width="498" height="200" alt="image" src="https://github.com/user-attachments/assets/1bb1d35c-f0cc-4e62-85f0-79767e3c2cbb" />
 
 
-# yo, I'm Lakshya 👾
+# hey, I'm Lakshya 👋
 
-`professional overthinker` • `unprofessional bug creator`
+just a guy who opens VS Code to fix one bug and ends up building an entirely new project.
 
-- 💻 I write code. Sometimes it even works.
-- 🧠 99% ideas, 1% sleep, 0% chill.
-- ⚡ Building cool stuff nobody asked for (yet).
-- ☁️ Previously causing cloud-related problems @ Microsoft.
-- 🐛 My bugs have bugs. It's a family business.
+- building stuff, breaking stuff.
+- occasionally touching grass.
+- have way too many project ideas.
+- somehow got paid to play with cloud and AI at Microsoft.
 
-**Currently:** Turning caffeine and questionable ideas into production-ready questionable ideas.
+### things I mess around with
+C++ · Python · JavaScript · TypeScript · React · Node · Azure · PostgreSQL
 
-### my weapons of choice 🔫
-`C++` `Python` `JavaScript` `TypeScript` `Node.js` `Next.js` `PostgreSQL` `MongoDB` `Azure` `AWS`
+[portfolio](https://www.thelakshya.me) · [linkedin](https://www.linkedin.com/)
 
-### stalk me elsewhere 👀
-[LinkedIn](https://www.linkedin.com/in/lakshya-jain-490ab9211/) • [Portfolio](https://www.thelakshya.me)
-
----
-
-*If it works, don't touch it. If it doesn't, blame the dependencies.* 🫡
+*works on my machine™*
