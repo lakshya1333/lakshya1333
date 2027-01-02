@@ -13,6 +13,6 @@ just a guy who opens VS Code to fix one bug and ends up building an entirely new
 ### things I mess around with
 C++ · Python · JavaScript · TypeScript · React · Node · Azure · PostgreSQL
 
-[portfolio](https://www.thelakshya.me) · [linkedin]([https://www.linkedin.com/](https://www.linkedin.com/in/lakshya-jain-490ab9211/))
+[portfolio](https://www.thelakshya.me) · [linkedin](https://www.linkedin.com/in/lakshya-jain-490ab9211/)
 
 *works on my machine™*
